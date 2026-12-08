@@ -59,6 +59,14 @@ databases:
     # space.
     #
     # If you later upgrade to a paid instance type, you can
+              property: user
+
+      - key: N8N_DIAGNOSTICS_ENABLED
+        value: "false"
+      - key: N8N_VERSION_NOTIFICATIONS_ENABLED
+        value: "false"
+      - key: N8N_TEMPLATES_ENABLED
+        value: "false"
     # increase the disk size to any multiple of 5 GB by
     # setting the `diskSizeGB` property.
     #
